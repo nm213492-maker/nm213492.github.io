@@ -1,14 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-US">
-<head>
-<title>The Weather Channel</title>
-</head>
-<body>
-    <p> The Weather Channel covers the next ten days of Pittsburgh. December 2026 is the channel's upcoming topic on information. Whether the next day will be a sunny and bright one or a cold and cloudy day, The Weather Channel is there to provide help.</p>
-     <a href="">https://weather.com/us/pennsylvania/city/pittsburgh/tenday</a>
-
-<h6>Home</h6>
-<a href="">https://nm213492-maker.github.io/nm213492github.io/upcomingweatherinpittsburghpa.html</a>
-
-  </body>
+  <head>
+     <title>The Weather Channel</title>
+  </head>
+      <body>
+         <p> The Weather Channel covers the next ten days of Pittsburgh. December 2026 is the channel's upcoming topic on information. Whether the next day will be a sunny and bright one or a cold and cloudy day, The Weather Channel is there to provide help.</p>
+            <a href="">https://weather.com/us/pennsylvania/city/pittsburgh/tenday</a>
+       <h6>Home</h6>
+            <a href="">https://nm213492-maker.github.io/nm213492github.io/upcomingweatherinpittsburghpa.html</a>
+     </body>
 </html>
